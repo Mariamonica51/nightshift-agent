@@ -6,3 +6,4 @@ runs/*/STOP
 .DS_Store
 runs/
 .omega/
+.scannerwork/
