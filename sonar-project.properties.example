@@ -1,0 +1,8 @@
+# Copy this file to the target repository as sonar-project.properties
+# and edit the values for that project.
+sonar.projectKey=YOUR_ORG_YOUR_PROJECT
+sonar.organization=YOUR_ORGANIZATION
+sonar.sources=src
+sonar.tests=test
+sonar.test.inclusions=**/*.test.js,**/*.spec.js
+sonar.sourceEncoding=UTF-8

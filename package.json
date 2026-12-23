@@ -1,0 +1,20 @@
+{
+  "name": "nightshift-tech-debt-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Crash-resumable autonomous code-quality maintenance crew built with Tirion, Omega and SonarQube Cloud.",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test",
+    "check": "node --check src/index.mjs && node --check src/runner.mjs && node --check src/omega.mjs && node --check src/sonar.mjs && node --check src/safety.mjs && node --check src/state.mjs",
+    "omega:version": "omega --version"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "*",
+    "@future-agi/omega-sdk": "*",
+    "@future-agi/omega-memory": "*",
+    "dotenv": "^16.4.7"
+  }
+}
