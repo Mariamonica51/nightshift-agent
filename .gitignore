@@ -4,3 +4,5 @@ node_modules/
 runs/*/state.json
 runs/*/STOP
 .DS_Store
+runs/
+.omega/
